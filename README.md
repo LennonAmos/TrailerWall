@@ -4,6 +4,8 @@ TrailerWall is a Windows control panel for running VLC trailer playback across m
 
 It was built as a more powerful replacement for a small AutoHotkey trailer-wall script. Instead of editing script variables by hand, TrailerWall gives you a proper GUI with monitor selection, VLC checks, status screens, logs, playback options, and a big start/stop button.
 
+TrailerWall does not include, download, or provide trailers. You need to supply your own video files and place them in a folder for the app to play.
+
 ## Features
 
 - Launches VLC trailer playback across selected monitors.
@@ -94,5 +96,7 @@ TrailerWall.exe
 ## Notes
 
 TrailerWall uses VLC for playback. It does not include VLC itself.
+
+TrailerWall does not provide any trailer files. Users are responsible for acquiring their own videos and making sure they have permission to use them.
 
 If your antivirus warns about the app, that can happen with new unsigned self-contained Windows executables. Building from source with the commands above produces the same app.
