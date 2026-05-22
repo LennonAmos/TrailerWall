@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+
+# Published executable copied to the project root
+TrailerWall.exe
+
+# User/local files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS junk
+Thumbs.db
+Desktop.ini
